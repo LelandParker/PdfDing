@@ -7,8 +7,8 @@ readme = "README.md"
 
 [tool.poetry.dependencies]
 python = ">=3.11 <4.0"
-django = "==5.1.4"
-django-allauth = {extras = ["socialaccount"], version = "==65.3.0"}
+django = "==5.1.15"
+django-allauth = {extras = ["socialaccount"], version = "==65.13.0"}
 django-cleanup = "==9.0.0"
 django-htmx = "==1.21.0"
 gunicorn = "==23.0.0"
@@ -21,7 +21,7 @@ python-magic = "==0.4.27"
 qrcode= {extras = ["pil"], version = "==8.0 "}
 supervisor = "==4.2.5"
 whitenoise = {extras = ["brotli"], version = "==6.8.2 "}
-pypdf = "==5.1.0"
+pypdf = "==6.6.2"
 
 [tool.poetry.group.dev.dependencies]
 bandit = "==1.7.10"
